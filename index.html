@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>You've Been Spotted</title>
+
+<style>
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+#alert {
+    font-size: 120px;
+    display: none;
+}
+
+#snake {
+    width: 250px;
+    display: none;
+    margin-top: 20px;
+}
+
+#text {
+    display: none;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: crimson;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div id="alert">!</div>
+
+<img id="snake" src="https://i.imgur.com/4AiXzf8.gif">
+
+<div id="text">
+    <p>⚠️ You've been spotted.</p>
+    <p>+100 Respect</p>
+    <p>Stealth Level: Failed.</p>
+    <p>🌹 Relax… you're safe.</p>
+    <button onclick="window.location.href='https://instagram.com/'">
+        Return to the battlefield
+    </button>
+</div>
+
+<script>
+setTimeout(function(){
+    document.getElementById("alert").style.display = "block";
+},1000);
+
+setTimeout(function(){
+    document.getElementById("alert").style.display = "none";
+    document.getElementById("snake").style.display = "block";
+},2000);
+
+setTimeout(function(){
+    document.getElementById("text").style.display = "block";
+},3500);
+</script>
+
+</body>
+</html>
